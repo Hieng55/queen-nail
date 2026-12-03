@@ -27,6 +27,9 @@ export const metadata = {
     "Discover refined manicures, spa pedicures, waxing, and nail care at Queen Nails Spa in Waxhaw, North Carolina.",
   applicationName: "Queen Nails Spa",
   category: "beauty",
+  verification: {
+    google: "U84XuKrkvMmq9PSoRiwnmTAVqcVVj0mh3csg3ftgRMM",
+  },
   alternates: { canonical: "/" },
   robots: {
     index: true,
