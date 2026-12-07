@@ -52,9 +52,8 @@ export default function ContactSection({ asPageHeading = false }) {
             <div className="contact__detail contact__detail--hours">
               <span>Hours</span>
               <dl>
-                <div><dt>Tuesday – Saturday</dt><dd>9:30 AM – 7 PM</dd></div>
+                <div><dt>Monday – Saturday</dt><dd>9:30 AM – 7 PM</dd></div>
                 <div><dt>Sunday</dt><dd>10:30 AM – 5 PM</dd></div>
-                <div><dt>Monday</dt><dd>Closed</dd></div>
               </dl>
             </div>
 

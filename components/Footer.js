@@ -47,7 +47,7 @@ export default function Footer() {
             <p>Visit Queen Nails</p>
             <address>3905 Providence Road South<br />Suite D, Waxhaw, NC 28173</address>
             <a href="tel:+17042434698">(704) 243-4698</a>
-            <small>Tuesday – Saturday: 9:30 AM – 7 PM<br />Sunday: 10:30 AM – 5 PM</small>
+            <small>Monday – Saturday: 9:30 AM – 7 PM<br />Sunday: 10:30 AM – 5 PM</small>
           </div>
         </div>
 

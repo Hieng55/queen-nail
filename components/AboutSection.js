@@ -44,9 +44,8 @@ export default function AboutSection({ asPageHeading = false }) {
             <div className="about__hours">
               <p>Opening Hours</p>
               <dl>
-                <div><dt>Tue – Sat</dt><dd>9:30 AM – 7 PM</dd></div>
+                <div><dt>Mon – Sat</dt><dd>9:30 AM – 7 PM</dd></div>
                 <div><dt>Sunday</dt><dd>10:30 AM – 5 PM</dd></div>
-                <div><dt>Monday</dt><dd>Closed</dd></div>
               </dl>
             </div>
 
